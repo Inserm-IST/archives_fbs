@@ -35,7 +35,43 @@ SHORTEN = {
     "2013_IAS_Symposium" : "2013_Symposium", 
     "IAS 2007 Sydney" : "2007_Sydney", 
     "IAS_Conference_HIV_Pathogenesis_Treatment" : "HIV_Pathogenesis_Treatment", 
+    # Dossiers 07_2011_IAS_Rome 
+    "IAS 2011-Rome Docs" : "Docs",
+    "Slides-IAS 2011@Rome" : "Slides",
+    # Dossier IAS 2011-Rome Docs
+    "0-IAS-Infos and docs for Rome-FBS" : "infos_docs",
+    "00-IAS 20011 @Rome 14-15.07" : "14-15-07", 
+    "000-IAS-2011-Documents HIV Cure Rome" : "documents_hiv_cure", 
+    "1-IAS-E.Lundstrom-GC meeting Rome-Agenda-Docs-Final" : "e_lundstrom_agenda_docs",
+    "2-IAS-E.Lundstrom-IAS Member meeting 2011-Rome-FBS talk July 19" : "e_lundstrom_talk",
+    "3-IAS-AIDS 2012 @Rome" : "aids_2012", 
+    "4-IAS-2011-Rome-Satellites-Docs 29.06.11" : "docs_29-06-11",
+    "5-IAS-Rome-IAS 2013 CCC n°1" : "2013_ccc_1", 
+    "Act Up-Pauline Londeix Lancet on Investment" : "actup_londeix_lancet", 
+    "P.Debre-Reunion 5% GF-Asie Rome" : "debre_reunion_5_gf_asie", 
+    # Dossier 0-IAS-Infos and docs for Rome-FBS
+    "IAS-MC.Penicaud-HIV Cure-Final agenda-docs for AB Rome" : "penicaud_hiv_cure_agenda_docs_ab", 
+    "IAS-MC.Penicaud-HIV Cure-Final agenda-docs for ISWG Rome" : "penicaud_hiv_cure_agenda_docs_iswg", 
+    # Dossier 00-IAS 20011 @Rome 14-15.07
+    "IAS 2011-Last CCC 6 meeting@Rome" : "ccc_6_meeting", 
+    "IAS 2011-MC.Penicaud-HIV Cure-AmFar Satelite@Rome last_speaker_info" : "penicaud_hiv_cure_amfar_satellite",
+    "IAS 2011-NAM @Rome" : "nam",
+    "IAS 2011-MC.Penicaud-HIV Cure-Docs for TC July 15,2011" : "penicaud_hiv_cure_docs_tc_15-07-2011",
+    "IAS-O.Rescaniere-HIV Cure-Consult.forms FBS" : "rescaniere_hiv_cure_consult_forms",
+    "J.Montaner-Tasp Report and Planned Briefing@ IAS Rome" : "montaner_tasp_report_briefing",
+    # Dossier 000-IAS-2011-Documents HIV Cure Rome
+    "IAS-B.Audoin-HIV CURE-TC prep. AB" : "audoin_hiv_cure_tc_prep_ab",
+    "IAS-HIV Cure Strategy Documents-FBS to revised for June 24" : "hiv_cure_strategy_docs_revised_24-06",
+    "IAS-HIV Cure Strategy Documents for FBS to read" : "hiv_cure_strategy_docs",
+    "IAS-M.Penicaud-HIV Cure-Agenda and AB actions" : "penicaud_hiv_cure_agenda_ab_actions",
+    "IAS-M.Penicaud-HIV Cure List Consultants" : "penicaud_hiv_cure_list_consultants",
+    "IAS-M.Penicaud-HIV Cure-AB TC 01.07.11" : "penicaud_hiv_cure_ab_tc_01-07-11",
     
+
+    
+
+
+
     # Global
     "Institutions_Francaises": "instit_FR",
     "Collaborations_internationales": "Collab_intl",
