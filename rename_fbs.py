@@ -60,15 +60,111 @@ SHORTEN = {
     "IAS-O.Rescaniere-HIV Cure-Consult.forms FBS" : "rescaniere_hiv_cure_consult_forms",
     "J.Montaner-Tasp Report and Planned Briefing@ IAS Rome" : "montaner_tasp_report_briefing",
     # Dossier 000-IAS-2011-Documents HIV Cure Rome
-    "IAS-B.Audoin-HIV CURE-TC prep. AB" : "audoin_hiv_cure_tc_prep_ab",
-    "IAS-HIV Cure Strategy Documents-FBS to revised for June 24" : "hiv_cure_strategy_docs_revised_24-06",
-    "IAS-HIV Cure Strategy Documents for FBS to read" : "hiv_cure_strategy_docs",
-    "IAS-M.Penicaud-HIV Cure-Agenda and AB actions" : "penicaud_hiv_cure_agenda_ab_actions",
-    "IAS-M.Penicaud-HIV Cure List Consultants" : "penicaud_hiv_cure_list_consultants",
-    "IAS-M.Penicaud-HIV Cure-AB TC 01.07.11" : "penicaud_hiv_cure_ab_tc_01-07-11",
-    
+    "IAS-B.Audoin-HIV CURE-TC prep. AB" : "audoin_tc_prep_ab",
+    "IAS-HIV Cure Strategy Documents-FBS to revised for June 24" : "strategy_docs_revised_24-06",
+    "IAS-HIV Cure Strategy Documents for FBS to read" : "strategy_docs",
+    "IAS-M.Penicaud-HIV Cure-Agenda and AB actions" : "penicaude_agenda_ab_actions",
+    "IAS-M.Penicaud-HIV Cure List Consultants" : "penicaud_list_consultants",
+    "IAS-M.Penicaud-HIV Cure-AB TC 01.07.11" : "penicaud_ab_tc_01-07-11",
+    "IAS-M.Penicaud-HIV Cure-AB TC Report-Actions pts, july 1, 2011" : "penicaud_ab_tc_report_01-07-2011",
+    "IAS-M.Penicaud-HIV Cure-Rome Agenda" : "penicaud_rome_agenda",
+    "IAS-M.Penicaud-HIV Cure-AB TC AB Documents-July 2011" : "penicaud_ab_tc_documents_01-07-2011",
+    "IAS-SCOTT & MC.Penicaud--HIV Cure Document for TC june 29" : "scott_penicaud_tc_29-06-11",
+    "IAS-SCOTT-HIV Cure-Draft Priorities documents" : "scott_priorities_docs", 
+    "IAS-Special AIDS journal issue-mostly HIV Cure july 2011" : "special_aids_journal_issue",
+    # Dossier 1-IAS-E.Lundstrom-GC meeting Rome-Agenda-Docs-Final
+    "Folder_GC" : "folder_gc",
+    # Dossier 3-IAS-AIDS 2012 @Rome
+    "IAS-B.Kadasia-Nomination AIDS 2012 CCC for Regional WG" : "kadasia_nomination_ccc_regional_wg",
+    # Dossier4-IAS-2011-Rome-Satellites-Docs 29.06.1
+    "B.Autran-IAS 2011-Rome Satellite HIV Pathogenesis-Final documents" : "autran_pathogenesis_final_docs",
+    "IAS-Rome 2011-AmFar-Slides Sessions HIV Cure" : "amfar_slides",
+    # Dossier Slides-IAS 2011@Rome
+    "FBS-IAS 2011-Rome Slides" : "fbs_slides", 
+    "IAS 2011-Rome Slides" : "slides",
+    # Dossier FBS-IAS 2011-Rome Slides
+    "14-1-FBS-Slides CNIHR Rome 2011" : "14-1_slides_cnihr",
+    "14-2-FBS-Slides New Concepts in immunopathogenesis" : "14-2_slides_immunopathogenesis",
+    "14-3-FBS-IAS Session 30 years-T.Fauci": "14-3_slides_fauci", 
+    "14-4-FBS-IAS Members Meeting" : "14-4_members_meeting",
+    # Dossier 14-2-FBS-Slides New Concepts in immunopathogenesis
+    "Discussants" : "discussants",
+    "FBS-Slides New Concepts Closing" : "closing_slides",  
+    "Speakers" : "speakers",
+    # Dossier 14-3-FBS-IAS Session 30 years-T.Fauci
+    "FBS-Advancement of HIV research" : "advancement_hiv_research",
+    # Dossier IAS 2011-Rome Slides
+    "Global access-financial crisis" : "global_access_financial_crisis",
+    "HAART Complications" : "haart_complications",
+    "HIV Cure" : "hiv_cure",
+    "HIV2 model" : "hiv2_model",
+    "Inflammation Activation" : "inflammation_activation",
+    "Models of protection" : "models_protection",
+    "Operational research" : "operational_research",
+    "PMTCT" : "pmtct",
+    "Plenary preventive tools" : "plenary_preventive_tools",
+    "Reservoirs and Mechanisms disease progression" : "reservoirs_mechanisms_disease_progression",
+    "TasP" : "tasp",
+    "Vaccines" : "vaccines",
+    # Dossier 07_2011_IAS_Rome_Diapositives
+    "Photos" : "photos",
+    "Slides ppt version" : "slides_ppt_version",
+    "Slides pptx version" : "slides_pptx_version",
+    # Dossier Slides ppt version
+    "IAS 2011-Closing Rapporteur Reports" : "closing_rapporteur_reports",
+    # Dossier 07_2012_IAS_AIDS_WashingtonDC
+    "0-FBS-IAS-AIDS 2012 preconference" : "fbs_preconference", 
+    "1-AIDS 2012-FBS Docs" : "fbs_docs",
+    "2-FBS@AIDS 2012-on site docs" : "fbs_on_site_docs",
+    "3-AIDS 2012-post DC" : "post_dc",
+    "AIDS 2012-Educational Videos" : "educational_videos",
+    # Dossier 0-FBS-IAS-AIDS 2012 preconference
+    "1-AIDS 20012-Plenary session development" : "plenary_session_development",
+    "2-IAS 2013-CCC2 meeting Paris Feb.2012" : "ccc2_meeting_paris_feb_2012",
+    "3-AIDS 2012" : "aids_2012",
+    "4-IAS-HIV Cure pre-AIDS 2012" : "hiv_cure_pre_aids_2012",
+    # Dossier 1-AIDS 20012-Plenary session development
+    "IAS-AIDS 2012-Sessions development" : "sessions_development",
+    # Dossier 2-IAS 2013-CCC2 meeting Paris Feb.2012
+    "IAS-CCC2 meeting IAS 2013-Paris feb. 7, 2012" : "ccc2_meeting_ias_2013_paris_feb_7_2012",
+    # Dossier 3-AIDS 2012
+    "IAS-AIDS 2012-Proposal for French Ministers" : "proposal_french_ministers",
+    "IAS-AIDS 2012-Sessions development" : "sessions_development",
+    "IAS-HIV Cure-MC.Penicaud-AB @AIDS2012 Docs" : "hiv_cure-penicaud_ab_docs",
+    # Dossier 4-IAS-HIV Cure pre-AIDS 2012
+    "IADS-FBS Media London june 2012" : "media_london_june",
+    "IAS-HIV Cure-NRI review-S.Deeks revised version 22.06.12" : "nri_review_deeks_revised_22-06-12",
+    # Dossier 1-AIDS 2012-FBS Docs
+    "1-FBS-Infos@AIDS 2012" : "infos",
+    "2-FBS-HIV Cure@AIDS 2012" : "hiv_cure",
+    "3-FBS-Invitations @AIDS 2012" : "invitations", 
+    "4-FBS@AIDS 2012-Talks & Chairing" : "talk_chairing", 
+    # Dossier 2-FBS-HIV Cure@AIDS 2012
+    "FBS-Slides Sympo HIV Cure-Pre-AIDS 2012" : "slides_sympo_cure_pre_aids", 
+    "IAS-HIV Cure-MC.Penicaud-AB @AIDS2012 Docs" : "penicaud_docs", 
+    "IAS-HIV Cure-Nat. Comments & NRI final proofs" : "nat_comments_nri_final_proofs", 
+    "IAS-HIV Cure-WG Ethics Meeting @AIDS 2012" : "wg_ethics_meeting", 
+    # Dossier 3-FBS-Invitations @AIDS 2012
+    "AIDS 2012-IAS ILF Sessions" : "ilf_sessions", 
+    "AIDS 2012-WHO Invitation FBS" : "who_invitation_fbs", 
+    "ANRS" : "anrs", 
+    "Mairie Paris-Pacte Egalité des femmes" : "mairie_paris_pacte_egalite_femmes", 
+    # Dossier 4-FBS@AIDS 2012-Talks & Chairing
+    "FBS-IAS AIDS 2012-CNIHR meeting" : "cnihr-meeting", 
+    "Mairie Paris-Pacte Egalité des femmes" : "mairie_paris_pacte_egalite_femmes", 
+    # Dossier 2-FBS@AIDS 2012-on site docs
+    "2-FBS-Slides & Talks@DC 2012" : "slides_talks", 
+    "AIDS 2012-Closing Speeches" : "closing_speeches", 
+    "ANRS-NIDA Meeting Nora Volkow-JFD @ AIDS 2012" : "anrs_nida_meeting_volkow", 
+    "IAS-HIV Cure-Advisory Board@AIDS2012-final docs" : "advisory_board_final_docs", 
+    "IAS-HIV Cure-WG Ethics @AIDS 2012" : "wg_ethics", 
+    # Dossier 2-FBS-Slides & Talks@DC 2012
+    "0-Drafts & photos" : "draft_photos", 
+    # Dossier AIDS 2012-Closing Speeches
+    "WHO@ AIDS 2012 Docs" : "who_docs", 
 
-    
+
+
 
 
 
