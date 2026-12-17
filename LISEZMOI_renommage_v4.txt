@@ -1,0 +1,34 @@
+RENOMMAGE DES CHEMINS TROP LONGS (V4) - 2026-12-17
+
+OBJECTIF
+Ramener à 200 caractères ou moins les chemins encore trop longs après les étapes
+précédentes (dictionnaire d'abréviations, retrait des séquences déjà présentes chez
+les dossiers parents).
+
+CONVENTION
+- Tout nom de dossier ou de fichier contenant le caractère « ~ » a été tronqué.
+- Le « ~ » est suivi d'un identifiant numérique unique (ex. ~0042). Le caractère « ~ »
+  n'apparaissait dans aucun nom avant cette étape (vérifié par le script).
+- Forme : <début du nom d'origine>~<identifiant>. L'extension du fichier est conservée.
+- La règle est appliquée par dossier, pas par chemin : tous les fichiers d'un même
+  dossier tronqué se retrouvent sous le même nom de dossier.
+- Plafond appliqué : 20 caractères par nom. 372 noms renommés,
+  4638 chemins modifiés.
+
+FICHIERS DE RÉFÉRENCE (à conserver avec le fonds)
+- mapping_segments_v4.csv : une ligne par nom renommé (identifiant, chemin et nom avant,
+  nom après). Suffit à inverser l'étape V4.
+- mapping_chemins_v4.csv : une ligne par chemin (chemin d'origine, chemin avant V4,
+  chemin V4). C'est la seule référence pour remonter jusqu'aux noms d'origine : les
+  étapes précédentes (accents et caractères spéciaux supprimés, minuscules,
+  abréviations) ne sont pas réversibles par calcul.
+
+POUR INVERSER
+Remplacer chaque nom portant un identifiant par la valeur de la colonne « nom v3» de
+mapping_segments_v4.csv (fonction restore_path du notebook), puis retrouver le chemin
+d'origine avec mapping_chemins_v4.csv.
+
+LIMITES
+Les identifiants sont attribués par ordre alphabétique des chemins : ils ne valent que
+pour ce corpus. Si le corpus change, relancer le script et remplacer ensemble les deux
+fichiers de référence.

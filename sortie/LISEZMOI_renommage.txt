@@ -1,0 +1,37 @@
+RENOMMAGE DES CHEMINS DU FONDS FBS - 2026-12-17
+
+OBJECTIF
+Ramener tous les chemins relatifs à 200 caractères ou moins, sans perdre
+l'information : chaque nouveau chemin est relié à son chemin d'origine par
+mapping_chemins_final.csv.
+
+ÉTAPES (colonnes de mapping_chemins_final.csv)
+- new path v2 : accents et caractères spéciaux remplacés par « _ », minuscules,
+  abréviations du dictionnaire (shorten_rules.py). Extension conservée telle quelle.
+- new path v3 : retrait des séquences de 3 mots ou plus déjà présentes dans un
+  dossier parent.
+- new path : plafonnement des noms encore trop longs (371 noms, plafond de 20
+  caractères), puis dédoublonnage (86 noms).
+
+CONVENTION
+- Un nom contenant « ~ » a été tronqué ou dédoublonné : <début du nom>~<identifiant>.
+  Le « ~ » n'existe dans aucun nom autrement. L'identifiant est unique pour tout le fonds.
+- Seule une extension de 1 à 5 caractères alphanumériques est traitée comme extension ;
+  un point dans un nom de dossier est un caractère spécial comme un autre.
+- La règle est appliquée par dossier : tous les fichiers d'un même dossier se retrouvent
+  sous le même nom de dossier.
+
+FICHIERS DE RÉFÉRENCE (à conserver ensemble avec le fonds)
+- mapping_chemins_final.csv : une ligne par dossier ou fichier (chemin d'origine ->
+  nouveau chemin). C'est la référence pour toute inversion.
+- mapping_segments_final.csv : liste des noms tronqués ou dédoublonnés et de leur identifiant.
+- shorten_rules.py : dictionnaire d'abréviations utilisé.
+
+POUR INVERSER
+python apply_renaming.py --reverse --src <arborescence renommée> --dest <dossier de
+restauration> --mapping mapping_chemins_final.csv --execute
+
+LIMITES
+Les noms d'origine avec espace en début ou fin de nom ont perdu cet espace dans le fichier
+d'arborescence : la restauration les rend sans cet espace. Les identifiants valent pour ce
+corpus : si le corpus change, régénérer la table.

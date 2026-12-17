@@ -1,0 +1,10 @@
+Source : /Users/valentinelemeteyer/Desktop/versement_AN_FBS_copie_Fanny/test_fonds_FBS
+Destination : /Users/valentinelemeteyer/Desktop/fbs_renomme
+Sens : aller (nouveaux noms)
+Éléments appariés : 80 (19 dossiers, 61 fichiers, 0.10 Go)
+Sur le disque mais absents de la table : 40692
+Dans la table mais absents du disque : 40706
+Noms ambigus (deux éléments pour la même clé) : 0
+Fichiers système hors table / liens symboliques ignorés : 1856 / 0
+Chemin absolu de destination le plus long : 148 caractères
+Espace libre : 722.87 Go
